@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title description">
+<title id="title">Kauwxy — I build the ridiculous.</title><desc id="description">An animated pink and black arcade-style banner with Kauwxy's pixel robot face.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211628"/><stop offset="1" stop-color="#10121f"/></linearGradient>
+ <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#fff3f9"/><stop offset=".45" stop-color="#ffb5d7"/><stop offset="1" stop-color="#ee71b5"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#f368c0" stop-opacity=".24"/><stop offset="1" stop-color="#f368c0" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#f8a5da" stroke-opacity=".065"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="998" height="338" rx="26"/></clipPath>
+ <clipPath id="typing"><rect x="48" y="194" width="525" height="34"><animate attributeName="width" values="0;525;525;0" keyTimes="0;.28;.89;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <path id="spark" d="M0 -7L2 -2 7 0 2 2 0 7 -2 2 -7 0 -2 -2Z"/>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="340" fill="url(#bg)"/><rect width="1000" height="340" fill="url(#grid)"/>
+ <ellipse cx="790" cy="170" rx="245" ry="210" fill="url(#halo)"/>
+ <path d="M0 300H530L558 272H611M0 311H440L468 283H530M1000 39H870L845 64H810M1000 51H914L894 71" fill="none" stroke="#e986bb" stroke-opacity=".27" stroke-width="1.5"/>
+ <g fill="#e986bb" opacity=".65"><circle cx="611" cy="272" r="3"/><circle cx="810" cy="64" r="3"/><circle cx="894" cy="71" r="2"/></g>
+ <path d="M0 0H215L195 15H0ZM1000 340H830L850 325H1000Z" fill="#eb87b8" opacity=".85"/>
+ <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#e8a9cc">
+  <text x="49" y="60" font-size="16" letter-spacing="3">♡  VIRTUAL CREATOR / DEVELOPER</text>
+  <text x="50" y="105" font-size="14" letter-spacing="1.5" fill="#ffcce5">hey, i'm</text>
+  <text x="43" y="176" font-size="84" font-weight="900" letter-spacing="-5" fill="url(#pink)">KAUWXY</text>
+  <text x="48" y="220" font-size="23" font-weight="600" fill="#fff0f8" clip-path="url(#typing)">I build the ridiculous.</text>
+  <rect x="48" y="231" width="465" height="2" fill="#722b5c"/><rect x="48" y="231" width="88" height="2" fill="#ffb3da"><animate attributeName="x" values="48;425;48" dur="7s" repeatCount="indefinite"/></rect>
+  <text x="48" y="264" font-size="15" fill="#c8b9d1">Minecraft  /  Game experiments  /  Creative tools</text>
+ </g>
+ <g transform="translate(786 170)">
+  <circle r="124" fill="#291a30" stroke="#ae568e" stroke-width="1.5"/>
+  <circle r="115" fill="none" stroke="#f5a6d2" stroke-opacity=".3" stroke-dasharray="2 7"/>
+  <circle r="130" fill="none" stroke="#f3a5d4" stroke-width="2" stroke-dasharray="32 23 3 19 14 726" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle>
+  <path d="M-140 0h12M128 0h12M0 -140v12M0 128v12" stroke="#d88aae" stroke-opacity=".75" stroke-linecap="round"/>
+  <g transform="translate(-84 -92)" shape-rendering="crispEdges">
+   <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.6s" repeatCount="indefinite"/>
+   <!-- pixel-art portrait based on the official Minecraft skin -->
+   <path fill="#10111a" d="M12 12H156V36H168V144H144V168H24V144H0V36H12Z"/>
+   <path fill="#f3e7ed" d="M24 12H144V24H156V132H144V144H24V132H12V24H24Z"/>
+   <path fill="#c88aaf" d="M12 48H36V144H12ZM132 48H156V144H132ZM0 72H12V156H0ZM156 72H168V156H156Z"/>
+   <path fill="#f7b7d5" d="M12 36H48V48H60V72H36V132H24V144H12ZM96 24H144V36H156V132H144V144H132V60H96Z"/>
+   <path fill="#e39cbe" d="M36 24H132V36H120V48H96V60H48V48H36Z"/>
+   <path fill="#fce4e7" d="M24 24H36V48H24ZM144 36H156V72H144ZM48 24H84V36H48Z"/>
+   <path fill="#d2af80" d="M24 0H48V12H60V36H24ZM120 0H144V36H108V12H120Z"/>
+   <path fill="#fff0c9" d="M24 0H48V12H36V24H24ZM120 0H144V24H132V12H120Z"/>
+   <path fill="#20202c" d="M48 60H120V72H132V132H120V156H48V144H36V84H48Z"/>
+   <path fill="#403445" d="M48 132H120V144H48Z"/>
+   <g fill="#ff9bd0" filter="url(#glow)">
+   <rect x="48" y="88" width="29" height="12"><animate attributeName="height" values="12;12;2;12;12" keyTimes="0;.75;.77;.80;1" dur="4.3s" repeatCount="indefinite"/></rect>
+   <rect x="91" y="88" width="29" height="12"><animate attributeName="height" values="12;12;2;12;12" keyTimes="0;.75;.77;.80;1" dur="4.3s" repeatCount="indefinite"/></rect>
+   <path d="M72 115H96V127H72Z"><animate attributeName="opacity" values="1;1;.65;1" dur="4.3s" repeatCount="indefinite"/></path></g>
+   <path fill="#53364e" d="M48 112H60V124H48ZM108 112H120V124H108Z"/>
+   <path fill="#f9edf2" d="M48 156H120V168H132V180H36V168H48Z"/>
+   <path fill="#df91b6" d="M36 168H48V180H36ZM120 168H132V180H120ZM72 168H96V180H72Z"/>
+   </g>
+  </g>
+  <g fill="#ffb9e1" filter="url(#glow)"><use href="#spark" x="-112" y="-75"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></use><use href="#spark" x="115" y="44"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></use><use href="#spark" x="100" y="-99" opacity=".7"/></g>
+  <path d="M-125 91l7-7 7 7 7-7 7 7v9l-14 12-14-12z" fill="#ff9bd0"/>
+ </g>
+ <rect x="1" y="1" width="998" height="338" rx="26" fill="none" stroke="#a35d96" stroke-width="2"/>
+</g></svg>
