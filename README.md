@@ -20,16 +20,16 @@ I make videos, build my own tools, and turn bad ideas into things you can actual
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/wQL8-ik1NTY"><img src="./assets/latest-1.jpg" width="100%" alt="Wait… How Is This Boat Driving Upside Down?!"></a><br>
+  <a href="https://www.youtube.com/shorts/KcCsgaaj8HE"><img src="./assets/latest-1.jpg" width="100%" alt="8,000+ Falling Blocks… Can You Guess It Before the Dr…"></a><br>
+  <sub><a href="https://www.youtube.com/shorts/KcCsgaaj8HE"><b>8,000+ Falling Blocks… Can You Guess It Before the Dr…</b></a></sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <a href="https://www.youtube.com/shorts/wQL8-ik1NTY"><img src="./assets/latest-2.jpg" width="100%" alt="Wait… How Is This Boat Driving Upside Down?!"></a><br>
   <sub><a href="https://www.youtube.com/shorts/wQL8-ik1NTY"><b>Wait… How Is This Boat Driving Upside Down?!</b></a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/JzK_3CqUaFU"><img src="./assets/latest-2.jpg" width="100%" alt="The Grinch Stole Christmas… So I Chased Him on Ice!"></a><br>
+  <a href="https://www.youtube.com/shorts/JzK_3CqUaFU"><img src="./assets/latest-3.jpg" width="100%" alt="The Grinch Stole Christmas… So I Chased Him on Ice!"></a><br>
   <sub><a href="https://www.youtube.com/shorts/JzK_3CqUaFU"><b>The Grinch Stole Christmas… So I Chased Him on Ice!</b></a></sub>
-</td>
-<td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/1Vab8mGyLm8"><img src="./assets/latest-3.jpg" width="100%" alt="I Built an Underwater Ice Boat Track in Minecraft 🌊"></a><br>
-  <sub><a href="https://www.youtube.com/shorts/1Vab8mGyLm8"><b>I Built an Underwater Ice Boat Track in Minecraft 🌊</b></a></sub>
 </td>
 </tr>
 </table>
