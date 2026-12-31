@@ -20,16 +20,16 @@ I make videos, build my own tools, and turn bad ideas into things you can actual
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/SlO4LyxZHBY"><img src="./assets/latest-1.jpg" width="100%" alt="I Built Every Eeveelution Ice Boat Track at Sunset in…"></a><br>
-  <sub><a href="https://www.youtube.com/shorts/SlO4LyxZHBY"><b>I Built Every Eeveelution Ice Boat Track at Sunset in…</b></a></sub>
+  <a href="https://www.youtube.com/shorts/KRmI2eNyImw"><img src="./assets/latest-1.jpg" width="100%" alt="2,073,600 Redstone Lamps Playing Polish Cow (18p to 1…"></a><br>
+  <sub><a href="https://www.youtube.com/shorts/KRmI2eNyImw"><b>2,073,600 Redstone Lamps Playing Polish Cow (18p to 1…</b></a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/PrLnwHSuLZs"><img src="./assets/latest-2.jpg" width="100%" alt="How to Make Glowing LED Signs in Vanilla Minecraft!"></a><br>
+  <a href="https://www.youtube.com/shorts/LzvBQlHSNnk"><img src="./assets/latest-2.jpg" width="100%" alt="Can You Guess What Math Draws Here?"></a><br>
+  <sub><a href="https://www.youtube.com/shorts/LzvBQlHSNnk"><b>Can You Guess What Math Draws Here?</b></a></sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <a href="https://www.youtube.com/shorts/PrLnwHSuLZs"><img src="./assets/latest-3.jpg" width="100%" alt="How to Make Glowing LED Signs in Vanilla Minecraft!"></a><br>
   <sub><a href="https://www.youtube.com/shorts/PrLnwHSuLZs"><b>How to Make Glowing LED Signs in Vanilla Minecraft!</b></a></sub>
-</td>
-<td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/nQO-N4fENAk"><img src="./assets/latest-3.jpg" width="100%" alt="6,500+ Falling Blocks… Can You Guess Who This Is Befo…"></a><br>
-  <sub><a href="https://www.youtube.com/shorts/nQO-N4fENAk"><b>6,500+ Falling Blocks… Can You Guess Who This Is Befo…</b></a></sub>
 </td>
 </tr>
 </table>
