@@ -28,8 +28,8 @@ I make videos, build my own tools, and turn bad ideas into things you can actual
   <sub><a href="https://www.youtube.com/shorts/LzvBQlHSNnk"><b>Can You Guess What Math Draws Here?</b></a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/PrLnwHSuLZs"><img src="./assets/latest-3.jpg" width="100%" alt="How to Make Glowing LED Signs in Vanilla Minecraft!"></a><br>
-  <sub><a href="https://www.youtube.com/shorts/PrLnwHSuLZs"><b>How to Make Glowing LED Signs in Vanilla Minecraft!</b></a></sub>
+  <a href="https://www.youtube.com/shorts/SlO4LyxZHBY"><img src="./assets/latest-3.jpg" width="100%" alt="I Built Every Eeveelution Ice Boat Track in Minecraft!"></a><br>
+  <sub><a href="https://www.youtube.com/shorts/SlO4LyxZHBY"><b>I Built Every Eeveelution Ice Boat Track in Minecraft!</b></a></sub>
 </td>
 </tr>
 </table>
