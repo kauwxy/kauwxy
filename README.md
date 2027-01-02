@@ -20,16 +20,16 @@ I make videos, build my own tools, and turn bad ideas into things you can actual
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/JH1boacX1DE"><img src="./assets/latest-1.jpg" width="100%" alt="Wake up, it&#x27;s the 1st of the year... (18p → 1080p Red…"></a><br>
+  <a href="https://www.youtube.com/shorts/ZuDqpAtqHeo"><img src="./assets/latest-1.jpg" width="100%" alt="1 Block in Minecraft… Wait for the End"></a><br>
+  <sub><a href="https://www.youtube.com/shorts/ZuDqpAtqHeo"><b>1 Block in Minecraft… Wait for the End</b></a></sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <a href="https://www.youtube.com/shorts/JH1boacX1DE"><img src="./assets/latest-2.jpg" width="100%" alt="Wake up, it&#x27;s the 1st of the year... (18p → 1080p Red…"></a><br>
   <sub><a href="https://www.youtube.com/shorts/JH1boacX1DE"><b>Wake up, it&#x27;s the 1st of the year... (18p → 1080p Red…</b></a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/X8-VbE_BFDA"><img src="./assets/latest-2.jpg" width="100%" alt="I 3D Printed a Creeper in Minecraft"></a><br>
+  <a href="https://www.youtube.com/shorts/X8-VbE_BFDA"><img src="./assets/latest-3.jpg" width="100%" alt="I 3D Printed a Creeper in Minecraft"></a><br>
   <sub><a href="https://www.youtube.com/shorts/X8-VbE_BFDA"><b>I 3D Printed a Creeper in Minecraft</b></a></sub>
-</td>
-<td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/shorts/KRmI2eNyImw"><img src="./assets/latest-3.jpg" width="100%" alt="2,073,600 Redstone Lamps Playing Polish Cow (18p to 1…"></a><br>
-  <sub><a href="https://www.youtube.com/shorts/KRmI2eNyImw"><b>2,073,600 Redstone Lamps Playing Polish Cow (18p to 1…</b></a></sub>
 </td>
 </tr>
 </table>
